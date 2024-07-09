@@ -16,6 +16,11 @@ net start w32time
 w32tm /query /configuration
 
 
+
+I used the command below and it worked perfect:
+
+w32tm /config /manualpeerlist:time.windows.com /syncfromflags:manual /reliable:yes /update
+
 w32tm /query /status
 
 
