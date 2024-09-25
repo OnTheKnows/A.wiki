@@ -24,6 +24,12 @@ Install-Module AzureAD
 Import-Module AzureAD
 Connect-AzAccount
 
+Ended up with a permission issue with msDS-KeyCredentialLink on a specific account.  Ended up enabling inheritance in permissions and this resolved the issue.
+
+https://learn.microsoft.com/en-us/answers/questions/961420/msds-keycredentiallink-exported-back-to-ad
+This was after trying this:
+https://learn.microsoft.com/en-us/troubleshoot/azure/entra/entra-id/user-prov-sync/troubleshoot-permission-issue-sync-service-manager
+
 
 
 ![image](https://github.com/user-attachments/assets/aa128edc-3fcc-41a2-9280-be6791f9b1cd)
