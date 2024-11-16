@@ -25,14 +25,14 @@ A few notes:
 
 1. Install all available updates for your Windows Server and reboot.
 
-2. Place a copy of the MSTeams-x64.msix installer file on your server. For this example, I placed a copy of the file in C:\inline\msteams-x64.msix. 
+2. Place a copy of the MSTeams-x64.msix installer file on your server. For this example, I placed a copy of the file in C:\****\msteams-x64.msix. 
 
 3. Open an elevated powershell prompt.
 
-4. In the elevated Powershell prompt, run: Dism /Online /Add-ProvisionedAppxPackage /PackagePath:c:\inline\MSTeams-x64.msix /skipLicense
+4. In the elevated Powershell prompt, run: Dism /Online /Add-ProvisionedAppxPackage /PackagePath:c:\****\MSTeams-x64.msix /skipLicense
 
  If that does work, go to this command and step 5, otherwise, try this command.  If skip license isn't recognized, then remove that part of the command.
-Add-AppxPackage -Path c:\inline\msteams-x64.msix /skiplicense
+Add-AppxPackage -Path c:\****\msteams-x64.msix /skiplicense
 
 5. Take ownership of C:\Program Files\WindowsApps\MSTeams_<version> folder and give all users read
 
