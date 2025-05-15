@@ -1,0 +1,1 @@
+add-mailboxfolderpermission -identity user1@domain.com:\Calendar -user user2@domain.com -AccessRights Editor
